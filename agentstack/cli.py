@@ -15,6 +15,13 @@ def _print_json(data: object) -> None:
     print(json.dumps(data, indent=2, ensure_ascii=False))
 
 
+def _print_plan_markdown(plan: dict) -> None:
+    print(f"# Setup plan: {plan['preset']}\n\n{plan['description']}\n")
+    for step in plan['steps']:
+        print(f"- [ ] [{step['name']}]({step['official_url']}) ({step['license']}) — {step['install_hint']}")
+    print(f"\n{plan['note']}")
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="agentstack",
@@ -32,6 +39,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_plan = sub.add_parser("plan", help="Generate a safe setup blueprint for a curated preset")
     p_plan.add_argument("--preset", default="solo-founder", help="Preset name (solo-founder, video-ops, remote-minimal)")
+    p_plan.add_argument("--format", choices=("json", "md"), default="json", help="Output format (default: json)")
 
     sub.add_parser("presets", help="List available stack presets")
     sub.add_parser("validate", help="Validate catalog schema, licenses, and official GitHub URLs")
@@ -51,7 +59,11 @@ def main(argv: Sequence[str] | None = None) -> int:
             _print_json(get_tool(data, args.tool_id))
             return 0
         if args.command == "plan":
-            _print_json(build_plan(data, args.preset))
+            plan = build_plan(data, args.preset)
+            if args.format == "md":
+                _print_plan_markdown(plan)
+            else:
+                _print_json(plan)
             return 0
         if args.command == "presets":
             _print_json({"presets": data["presets"]})

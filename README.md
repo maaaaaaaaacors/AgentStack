@@ -127,6 +127,7 @@ agentstack show caveman
 # Generate a safe setup blueprint (solo-founder | video-ops | remote-minimal)
 agentstack plan --preset solo-founder
 agentstack plan --preset video-ops
+agentstack plan --preset solo-founder --format md
 
 # Validate catalog integrity (schema, licenses, official GitHub URLs)
 agentstack validate

@@ -50,6 +50,16 @@ class TestAgentStack(unittest.TestCase):
         with self.assertRaises(CatalogError):
             validate_catalog(data)
 
+    def test_plan_markdown_contains_upstream_links_and_checkboxes(self) -> None:
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            code = main(["plan", "--preset", "solo-founder", "--format", "md"])
+        self.assertEqual(code, 0)
+        plan = build_plan(load_catalog(), "solo-founder")
+        for step in plan["steps"]:
+            self.assertIn(f"- [ ] [{step['name']}]({step['official_url']})", buf.getvalue())
+        self.assertIn(plan["note"], buf.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()
