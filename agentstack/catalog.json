@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "workspaces",
+      "name": "Layer 1 · Workspaces & Orchestration",
+      "summary": "Run multiple AI coding agents side by side in isolated Git worktrees without file collisions."
+    },
+    {
+      "id": "efficiency",
+      "name": "Layer 2 · Token Efficiency & Coding Discipline",
+      "summary": "Cut output token waste and enforce clean, surgical engineering methodologies."
+    },
+    {
+      "id": "guardrails",
+      "name": "Layer 3 · Verification, Memory & Media QA",
+      "summary": "Deterministic offline gates that catch false greens, test past lessons, verify video renders, and protect rollbacks."
+    },
+    {
+      "id": "skills-docs",
+      "name": "Layer 4 · Official Skill Packs & Live Docs",
+      "summary": "First-party skill libraries and up-to-date documentation retrieval for agents."
+    }
+  ],
+  "presets": {
+    "solo-founder": {
+      "description": "Balanced daily stack for Claude Code & Codex: parallel worktrees + token savings + verification guardrails + live docs.",
+      "tools": ["orca", "caveman", "smartbot", "context7"]
+    },
+    "video-ops": {
+      "description": "End-to-end stack for AI video & content pipelines: orchestration + verification + offline FFmpeg QA gates.",
+      "tools": ["orca", "smartbot", "clipproof", "anthropic-skills"]
+    },
+    "remote-minimal": {
+      "description": "Lightweight remote-first coding agent stack with strict guardrails and coding discipline.",
+      "tools": ["t3code", "caveman", "karpathy-skills", "smartbot"]
+    }
+  },
+  "tools": [
+    {
+      "id": "orca",
+      "name": "Orca",
+      "layer": "workspaces",
+      "author": "Stably AI",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "25+ CLI agents"],
+      "summary": "Open-source AI Development Environment (ADE) to run parallel bots and coding agents in isolated Git worktrees with mobile companion & remote servers.",
+      "install_hint": "Download from https://orca.dev/download or see https://github.com/stablyai/orca"
+    },
+    {
+      "id": "t3code",
+      "name": "T3 Code",
+      "layer": "workspaces",
+      "author": "Ping Labs (pingdotgg)",
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "OpenCode"],
+      "summary": "Open-source desktop, web, and remote control plane for coding agents using your own subscriptions and isolated worktrees.",
+      "install_hint": "See official setup instructions at https://github.com/pingdotgg/t3code"
+    },
+    {
+      "id": "codex-cli",
+      "name": "OpenAI Codex CLI",
+      "layer": "workspaces",
+      "author": "OpenAI",
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "license": "Apache-2.0",
+      "supports": ["OpenAI Codex", "Terminal"],
+      "summary": "Official open-source terminal coding agent from OpenAI with local execution, sandboxing, and skill support.",
+      "install_hint": "See official install guide at https://github.com/openai/codex"
+    },
+    {
+      "id": "caveman",
+      "name": "Caveman",
+      "layer": "efficiency",
+      "author": "Julius Brussee",
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "supports": ["Claude Code", "Codex", "30+ agents"],
+      "summary": "Ultra-terse agent skill and proxy that cuts output token waste while keeping code, paths, and commands exact.",
+      "install_hint": "npx skills add JuliusBrussee/caveman"
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "layer": "efficiency",
+      "author": "Jesse Vincent (obra)",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Coding Agents"],
+      "summary": "Structured agentic skills framework and software development workflow covering brainstorming, planning, TDD, and verification.",
+      "install_hint": "See official installation instructions at https://github.com/obra/superpowers"
+    },
+    {
+      "id": "karpathy-skills",
+      "name": "Andrej Karpathy Coding Guidelines",
+      "layer": "efficiency",
+      "author": "Multica AI / Community",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "license": "Custom (see upstream repo)",
+      "supports": ["Claude Code", "Codex", "CLAUDE.md"],
+      "summary": "Focused CLAUDE.md / skill distillation tackling common LLM coding pitfalls: think first, simplicity, surgical diffs, and goal-driven checks.",
+      "install_hint": "See official instructions at https://github.com/multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "id": "smartbot",
+      "name": "SmartBot",
+      "layer": "guardrails",
+      "author": "Marcus Vinicius",
+      "repo": "maaaaaaaaacors/SmartBot",
+      "url": "https://github.com/maaaaaaaaacors/SmartBot",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "Python 3.9+"],
+      "summary": "Zero-dependency offline CLI + 4 Agent Skills for testable JSONL memory, anti-false-green delivery verification, secret-safe impact scanning, and two-pass SHA-256 rollbacks.",
+      "install_hint": "git clone https://github.com/maaaaaaaaacors/SmartBot.git && cd SmartBot && pip install -e . && smartbot install-skills --target all"
+    },
+    {
+      "id": "clipproof",
+      "name": "ClipProof",
+      "layer": "guardrails",
+      "author": "Marcus Vinicius",
+      "repo": "maaaaaaaaacors/ClipProof",
+      "url": "https://github.com/maaaaaaaaacors/ClipProof",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "FFmpeg", "Python 3.9+"],
+      "summary": "Offline video QA gate, dense timestamped contact sheets for multimodal LLMs, black/silence detection, and 2-pass -14 LUFS mastering + 4 Agent Skills.",
+      "install_hint": "git clone https://github.com/maaaaaaaaacors/ClipProof.git && cd ClipProof && pip install -e . && clipproof install-skills --target all"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Official Skills",
+      "layer": "skills-docs",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "license": "Custom (see upstream repo)",
+      "supports": ["Claude Code", "Agent Skills spec"],
+      "summary": "Official public repository of Agent Skills reference implementations and templates maintained by Anthropic.",
+      "install_hint": "See official instructions at https://github.com/anthropics/skills"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "layer": "skills-docs",
+      "author": "Upstash",
+      "repo": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "MCP"],
+      "summary": "Up-to-date, version-specific library documentation fetched directly into your coding agent via MCP to reduce hallucinated APIs.",
+      "install_hint": "See official MCP setup at https://github.com/upstash/context7"
+    }
+  ]
+}
