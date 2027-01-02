@@ -1,28 +1,84 @@
 <div align="center">
 
-<h1>
-  <img src="assets/agentstack-icon.png" alt="AgentStack" width="52" valign="middle" /> AgentStack
-</h1>
+<br />
 
-<h3>14 zero-overlap open-source tools for Claude Code &amp; Codex — plus a local checkup and 1-paste setup prompt.</h3>
+<img src="assets/agentstack-icon.png" alt="AgentStack Icon" width="92" />
+
+<h1>AgentStack</h1>
+
+<h3>14 open-source tools for Claude Code &amp; Codex. Zero overlap.</h3>
 
 <p>
-  <a href="GUIA-PT-BR.md"><strong>🇧🇷 Ler e copiar prompt em Português (Celular &amp; PC)</strong></a> ·
-  <a href="#copy-paste-setup-prompt-works-on-mobile">Copy-Paste Prompt</a> ·
-  <a href="#curated-catalog-14-zero-overlap-tools">Catalog (14)</a> ·
-  <a href="#optional-local-doctor--cli">Local CLI</a> ·
-  <a href="LICENSE">MIT License</a>
+  Stop installing duplicate tools or running random install scripts.<br />
+  4 clean layers of official GitHub repos — plus a <strong>1-paste mobile setup prompt</strong> and a read-only local <code>doctor</code>.
 </p>
 
-<img src="assets/agentstack-layers.gif" alt="Three-step visual overview of AgentStack: check your preset, view 14 zero-overlap tools across 4 layers, and copy a plain-text setup prompt" width="880" />
+<p>
+  <a href="#copy-paste-setup-prompt">
+    <img src="https://img.shields.io/badge/Copy_Setup_Prompt-Works_on_Mobile-0a84ff?style=for-the-badge" alt="Copy Setup Prompt" />
+  </a>
+  &nbsp;
+  <a href="#curated-catalog">
+    <img src="https://img.shields.io/badge/Explore_Catalog-14_Tools-10b981?style=for-the-badge" alt="Explore 14 Tools" />
+  </a>
+  &nbsp;
+  <a href="GUIA-PT-BR.md">
+    <img src="https://img.shields.io/badge/Português-Guia_BR-1f2937?style=for-the-badge" alt="Guia em Português" />
+  </a>
+</p>
+
+<p>
+  <sub>14 Official Upstream Repos &nbsp;·&nbsp; Zero Mirrored Code &nbsp;·&nbsp; Read-Only Local CLI &nbsp;·&nbsp; MIT License</sub>
+</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
+  <img src="assets/hero-light.png" alt="AgentStack 14 zero-overlap open-source tools across 4 layers in Light and Dark themes" width="100%" />
+</picture>
 
 </div>
 
+<br />
+
 ---
 
-## Copy-Paste Setup Prompt (Works on Mobile)
+<div align="center">
 
-Want to upgrade Claude Code or Codex **without running random scripts or installing duplicate tools**? Copy this plain-text prompt (`solo-founder` preset) right now — your AI explains one tool at a time, checks what you already have, reads the official upstream README/LICENSE, and asks approval before running anything:
+<h2 id="see-it-in-action">Pick a preset. Check locally. Install one tool at a time.</h2>
+
+<p>
+  Every tool owns <strong>one unique job</strong> (enforced automatically by <code>agentstack validate</code>),<br />
+  and every prompt tells your AI to read the official upstream README/LICENSE and ask before changing anything.
+</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agentstack-live-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/agentstack-live-light.gif">
+  <img src="assets/agentstack-live-light.gif" alt="Walkthrough of AgentStack presets, read-only doctor checkup, plain-text setup prompt, and 14-tool validation" width="900" />
+</picture>
+
+<p>
+  <sub>Illustrative walkthrough of AgentStack presets, <code>agentstack doctor</code>, <code>agentstack prompt --skip-detected</code>, and <code>agentstack validate</code>.</sub>
+</p>
+
+</div>
+
+<br />
+
+---
+
+<div align="center">
+
+<h2 id="copy-paste-setup-prompt">1-Paste Setup Prompt (Works on Mobile)</h2>
+
+<p>Copy this plain-text <code>solo-founder</code> prompt into Claude Code or Codex right now — zero sketchy scripts:</p>
+
+</div>
 
 ```text
 Help me review and optionally set up the 'solo-founder' AgentStack (complementary open-source tools, zero overlap).
@@ -44,13 +100,32 @@ Rules for you (required):
 Start with #1: check if it is already present on my machine and ask whether I want to install it.
 ```
 
+> [!NOTE]
 > **Author disclosure:** `SmartBot`, `ClipProof`, and `LidAwake` are maintained by the author of this catalog (`marcusvinicius-io`). Every other entry links directly to its independent upstream authors and official GitHub repository — zero mirrored code.
+
+<br />
 
 ---
 
-## Curated Catalog (14 Zero-Overlap Tools)
+<div align="center">
 
-Every tool owns **one unique job** (enforced automatically by `agentstack validate` alongside URL/repo match and non-empty licenses).
+<h2>How AgentStack Works</h2>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/modes-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/modes-light.png">
+  <img src="assets/modes-light.png" alt="AgentStack 1-paste prompt, read-only local doctor, and validated 14-tool catalog in Light and Dark themes" width="100%" />
+</picture>
+
+</div>
+
+<br />
+
+---
+
+<h2 id="curated-catalog">Curated Catalog (14 Zero-Overlap Tools)</h2>
 
 ### Layer 1 · Workspace, Agent Engine &amp; macOS Runtime
 
@@ -58,7 +133,7 @@ Every tool owns **one unique job** (enforced automatically by `agentstack valida
 |---|---|---|---|---|
 | **[Orca](https://github.com/stablyai/orca)** | Multi-Agent Workspace | Stably AI | MIT | Open-source AI Development Environment (ADE) for parallel bots &amp; 25+ CLI agents in isolated Git worktrees. |
 | **[OpenAI Codex CLI](https://github.com/openai/codex)** | Terminal Coding Agent | OpenAI | Apache-2.0 | Official open-source terminal coding agent from OpenAI with local execution, sandboxing, and Agent Skills. |
-| **[LidAwake](https://github.com/marcusvinicius-io/LidAwake)** | Lid-Closed macOS Runtime | Marcus Vinicius | MIT | macOS Orca plugin + CLI to toggle `pmset disablesleep` cleanly (Password &amp; optional Touch ID, zero `sudoers` hacks). |
+| **[LidAwake](https://github.com/marcusvinicius-io/LidAwake)** | Lid-Closed macOS Runtime | Marcus Vinicius | MIT | Native macOS menu bar app (Liquid Glass on macOS 26+, Touch ID or Password, open-lid Desk Mode &amp; live host app icons) + CLI &amp; Orca plugin. |
 
 ### Layer 2 · Token Savings, Cost Visibility &amp; Engineering Discipline
 
@@ -93,59 +168,55 @@ Every tool owns **one unique job** (enforced automatically by `agentstack valida
 | **Orca** (`stablyai/orca`) | **[T3 Code](https://github.com/pingdotgg/t3code)** (MIT) | Lightweight web/desktop remote control plane over a full ADE. |
 | **Superpowers / Spec Kit** | **[Andrej Karpathy Coding Guidelines](https://github.com/multica-ai/andrej-karpathy-skills)** | Single zero-setup `CLAUDE.md` file enforcing think-first, surgical diffs &amp; simplicity. |
 
+<br />
+
 ---
 
-## Optional Local Doctor &amp; CLI
+<details>
+<summary><strong>For Developers — Optional Local Doctor, CLI, Blueprint &amp; Tests</strong></summary>
 
-On your computer (Python 3.9+, zero dependencies), run `agentstack doctor` to inspect your local environment against any preset (`solo-founder`, `full-stack-pro`, `video-ops`, `codebase-audit`, or `all`):
-- **Honest states:** reports `detected`, `not_confirmed` (e.g., MCP servers configured inside an IDE or ad-hoc `npx` tools), or `not_applicable` (e.g., macOS-only `LidAwake` is excluded from your score on Linux/Windows).
-- **Equal transparent weights** per applicable tool, real `SKILL.md` directory verification (ignores empty files), and explicit author disclosure.
-- **`agentstack prompt --skip-detected`** prints pure plain text omitting tools already detected locally — zero escaped JSON, zero raw third-party install commands embedded in the prompt.
+<br />
+
+On your computer (Python 3.9+, zero dependencies), `agentstack doctor` inspects your local environment against any preset (`solo-founder`, `full-stack-pro`, `video-ops`, `codebase-audit`, or `all`):
+- **Honest states:** reports `detected`, `not_confirmed`, or OS-aware `not_applicable`.
+- **Equal transparent weights** per applicable tool, real `SKILL.md` directory verification, and explicit author disclosure.
+- **`agentstack prompt --skip-detected`** prints pure plain text omitting already-detected tools.
 
 ```bash
 git clone https://github.com/marcusvinicius-io/AgentStack.git
 cd AgentStack
 pip install -e .
 
-# 1. Local preset checkup (offline, read-only)
 agentstack doctor --preset solo-founder
-
-# 2. Print a clean plain-text setup prompt skipping already-detected tools
 agentstack prompt --preset solo-founder --skip-detected
-
-# 3. Explore tools or validate catalog integrity
 agentstack list --layer guardrails
 agentstack show playwright-mcp
 agentstack validate
 ```
-
-<details>
-<summary>For developers: full 4-layer diagram, prompt preview &amp; live CLI demo</summary>
 
 <p align="center">
   <img src="assets/stack-blueprint.png" alt="Full 4-layer AgentStack blueprint diagram with 14 zero-overlap tools" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/feat-cli.png" alt="Plain-text output preview of agentstack prompt --preset solo-founder" width="100%" />
-</p>
-
-<p align="center">
   <img src="assets/agentstack-demo.gif" alt="Live terminal output of agentstack doctor and agentstack prompt" width="860" />
 </p>
 
-</details>
-
----
-
-## Tests &amp; Contributing
+### Running Tests Locally
 
 ```bash
 python3 -B -m unittest discover -s tests -v
 ```
 
-Tested on Python 3.9–3.14 (catalog schema integrity, unique jobs, strict skill-directory detection, OS awareness, and plain-text prompt output). See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## License
+</details>
 
-MIT (catalog metadata &amp; CLI code) — see [LICENSE](LICENSE).
+<br />
+
+---
+
+<div align="center">
+  <p><strong>MIT License</strong> — see <a href="LICENSE">LICENSE</a></p>
+  <p><sub>More free open-source tools by <a href="https://github.com/marcusvinicius-io">marcusvinicius-io</a>: <a href="https://github.com/marcusvinicius-io/LidAwake">LidAwake</a> &nbsp;·&nbsp; <a href="https://github.com/marcusvinicius-io/SmartBot">SmartBot</a> &nbsp;·&nbsp; <a href="https://github.com/marcusvinicius-io/ClipProof">ClipProof</a></sub></p>
+</div>

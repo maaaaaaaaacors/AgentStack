@@ -1,20 +1,72 @@
-# AgentStack — Guia Rápido em Português (Celular & Computador)
+<div align="center">
 
-> **No celular?** Você já pode copiar o prompt pronto abaixo sem instalar nada e colar no seu Claude Code ou Codex quando abrir o computador.
+<br />
 
-## O que é o AgentStack
+<img src="assets/agentstack-icon.png" alt="Ícone AgentStack" width="84" />
 
-Uma curadoria de **14 projetos open source oficiais** organizados por função principal + diagnóstico local opcional (`agentstack doctor`) e gerador de prompt em texto puro (`agentstack prompt`):
+<h1>AgentStack — Guia em Português</h1>
 
-<p align="center">
-  <img src="assets/agentstack-layers.gif" alt="Fluxo em 3 passos do AgentStack: checar preset, ver as 14 ferramentas organizadas por função principal e copiar o prompt (trecho resumido)" width="100%" />
+<h3>14 ferramentas open source para Claude Code &amp; Codex. Zero sobreposição.</h3>
+
+<p>
+  Curadoria de <strong>14 repositórios oficiais</strong> em 4 camadas limpas — com <strong>prompt pronto para copiar no celular</strong><br />
+  e diagnóstico local opcional somente leitura (<code>agentstack doctor</code>).
 </p>
 
-## Prompts prontos para copiar agora (escolha seu objetivo)
+<p>
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/English-README-1f2937?style=for-the-badge" alt="English README" />
+  </a>
+</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
+  <img src="assets/hero-light.png" alt="AgentStack com 14 ferramentas em 4 camadas nos temas Claro e Escuro" width="100%" />
+</picture>
+
+</div>
+
+<br />
+
+---
+
+<div align="center">
+
+<h2>Como funciona em 4 passos</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agentstack-live-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/agentstack-live-light.gif">
+  <img src="assets/agentstack-live-light.gif" alt="Fluxo do AgentStack: escolher preset, rodar diagnóstico local, copiar prompt em texto puro e validar catálogo" width="880" />
+</picture>
+
+</div>
+
+<br />
+
+---
+
+<div align="center">
+
+<h2>Escolha um preset. Verifique localmente. Instale com controle.</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/modes-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/modes-light.png">
+  <img src="assets/modes-light.png" alt="Prompt pronto, diagnóstico local e catálogo validado do AgentStack" width="100%" />
+</picture>
+
+</div>
+
+<br />
+
+## Prompt pronto para copiar agora (`solo-founder`)
 
 Cole no seu Claude Code ou Codex — o prompt instrui a IA a analisar uma ferramenta por vez, ler a documentação oficial e **pedir sua aprovação explícita antes de instalar ou alterar qualquer configuração**:
 
-### 1. Uso diário (`solo-founder`)
 ```text
 Help me review and optionally set up the 'solo-founder' AgentStack (complementary open-source tools).
 
@@ -35,20 +87,8 @@ Rules for you (required):
 Start with #1: check if it is already present on my machine and ask whether I want to install it.
 ```
 
-<details>
-<summary>2. Projeto Web Completo (<code>full-stack-pro</code>) e 3. Operação de Vídeo (<code>video-ops</code>)</summary>
-
-No computador (sem precisar de `pip`), gere o prompt exato para qualquer perfil:
-
-```bash
-python3 -B -m agentstack.cli prompt --preset full-stack-pro
-python3 -B -m agentstack.cli prompt --preset video-ops
-python3 -B -m agentstack.cli prompt --preset codebase-audit
-```
-
-</details>
-
-*(Transparência: `SmartBot`, `ClipProof` e `LidAwake` são mantidos pelo mesmo autor deste catálogo; todos os demais projetos pertencem aos seus respectivos autores oficiais.)*
+> [!NOTE]
+> **Transparência:** `SmartBot`, `ClipProof` e `LidAwake` são mantidos pelo mesmo autor deste catálogo (`marcusvinicius-io`); todos os demais projetos pertencem aos seus respectivos autores oficiais.
 
 ## Diagnóstico local opcional (no computador)
 
@@ -60,3 +100,7 @@ pip install -e .
 agentstack doctor --preset solo-founder
 agentstack prompt --preset solo-founder --skip-detected
 ```
+
+## Licença
+
+MIT — código aberto, 100% local e sem telemetria.
