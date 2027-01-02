@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "layers": [
+    {
+      "id": "workspaces",
+      "name": "Layer 1 · Workspace, Agent Engine & macOS Runtime",
+      "summary": "Orchestrate parallel coding agents in isolated Git worktrees and keep your laptop alive with the lid closed."
+    },
+    {
+      "id": "efficiency",
+      "name": "Layer 2 · Token Savings, Cost Visibility & Engineering Discipline",
+      "summary": "Cut output token waste, measure exact API/subscription usage, and guide agents with specs and TDD workflows."
+    },
+    {
+      "id": "guardrails",
+      "name": "Layer 3 · Verification, AST Search, Context Packing & Video QA",
+      "summary": "Deterministic offline gates, structural AST refactoring, clean repo packaging, and broadcast video mastering."
+    },
+    {
+      "id": "skills-docs",
+      "name": "Layer 4 · Official Skills, Live Docs & Browser MCP",
+      "summary": "First-party skill packs, version-accurate library docs, and real browser automation via MCP."
+    }
+  ],
+  "presets": {
+    "solo-founder": {
+      "description": "Zero-overlap daily stack for Claude Code & Codex: parallel worktrees, lid-closed runtime, token savings, cost tracking, verification gates, and live docs.",
+      "tools": ["orca", "lidawake", "caveman", "ccusage", "smartbot", "context7"]
+    },
+    "full-stack-pro": {
+      "description": "Complete engineering stack from spec-driven architecture and AST refactoring to live docs and Playwright browser testing.",
+      "tools": ["orca", "caveman", "spec-kit", "ast-grep", "smartbot", "context7", "playwright-mcp"]
+    },
+    "video-ops": {
+      "description": "End-to-end stack for AI video & content pipelines: parallel orchestration, lid-closed overnight runs, delivery gates, and offline FFmpeg QA.",
+      "tools": ["orca", "lidawake", "smartbot", "clipproof", "anthropic-skills"]
+    },
+    "codebase-audit": {
+      "description": "Pure CLI stack for deep codebase audits: Codex CLI, repo context packing, AST search, offline verification, and token usage analytics.",
+      "tools": ["codex-cli", "repomix", "ast-grep", "smartbot", "ccusage"]
+    }
+  },
+  "tools": [
+    {
+      "id": "orca",
+      "name": "Orca",
+      "job": "Multi-Agent Workspace",
+      "layer": "workspaces",
+      "author": "Stably AI",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "25+ CLI agents"],
+      "summary": "Open-source AI Development Environment (ADE) to run parallel bots and coding agents in isolated Git worktrees with mobile companion & remote servers.",
+      "install_hint": "Download from https://orca.dev/download or see https://github.com/stablyai/orca"
+    },
+    {
+      "id": "codex-cli",
+      "name": "OpenAI Codex CLI",
+      "job": "Terminal Coding Agent",
+      "layer": "workspaces",
+      "author": "OpenAI",
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "license": "Apache-2.0",
+      "supports": ["OpenAI Codex", "Terminal", "Agent Skills"],
+      "summary": "Official open-source terminal coding agent from OpenAI with local execution, sandboxing, and native Agent Skills support.",
+      "install_hint": "See official install guide at https://github.com/openai/codex"
+    },
+    {
+      "id": "lidawake",
+      "name": "LidAwake",
+      "job": "Lid-Closed macOS Runtime",
+      "layer": "workspaces",
+      "author": "Marcus Vinicius",
+      "repo": "marcusvinicius-io/LidAwake",
+      "url": "https://github.com/marcusvinicius-io/LidAwake",
+      "license": "MIT",
+      "supports": ["Orca Plugin", "macOS CLI", "Touch ID", "Password"],
+      "summary": "Keep your MacBook awake with the lid closed so background AI bots never die — Orca status-bar plugin + macOS CLI with Password & Touch ID (zero sudoers hacks).",
+      "install_hint": "git clone https://github.com/marcusvinicius-io/LidAwake.git && cd LidAwake && pip install -e . && lid-awake status"
+    },
+    {
+      "id": "caveman",
+      "name": "Caveman",
+      "job": "Output Token Compression",
+      "layer": "efficiency",
+      "author": "Julius Brussee",
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "supports": ["Claude Code", "Codex", "30+ agents"],
+      "summary": "Ultra-terse agent skill and proxy that cuts output token waste while keeping code, paths, and commands exact.",
+      "install_hint": "npx skills add JuliusBrussee/caveman"
+    },
+    {
+      "id": "ccusage",
+      "name": "ccusage",
+      "job": "Token & Cost Analytics",
+      "layer": "efficiency",
+      "author": "ccusage Maintainers",
+      "repo": "ccusage/ccusage",
+      "url": "https://github.com/ccusage/ccusage",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Local JSONL"],
+      "summary": "Fast local CLI dashboard that analyzes your Claude Code and Codex JSONL logs to track daily token burn, cache hit rates, and exact cost.",
+      "install_hint": "npx ccusage@latest (see https://github.com/ccusage/ccusage)"
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "job": "TDD & Workflow Skills",
+      "layer": "efficiency",
+      "author": "Jesse Vincent (obra)",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Coding Agents"],
+      "summary": "Structured agentic skills framework and engineering workflow covering brainstorming, planning, TDD, and systematic verification.",
+      "install_hint": "See official installation instructions at https://github.com/obra/superpowers"
+    },
+    {
+      "id": "spec-kit",
+      "name": "GitHub Spec Kit",
+      "job": "Spec-Driven Development",
+      "layer": "efficiency",
+      "author": "GitHub",
+      "repo": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Copilot", "Cursor"],
+      "summary": "Official GitHub toolkit for Spec-Driven Development — turn clear written specifications into structured plans and tasks before agents write code.",
+      "install_hint": "See official setup guide at https://github.com/github/spec-kit"
+    },
+    {
+      "id": "smartbot",
+      "name": "SmartBot",
+      "job": "Delivery Gate & SHA-256 Rollback",
+      "layer": "guardrails",
+      "author": "Marcus Vinicius",
+      "repo": "marcusvinicius-io/SmartBot",
+      "url": "https://github.com/marcusvinicius-io/SmartBot",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "Python 3.9+"],
+      "summary": "Zero-dependency offline CLI + 4 Agent Skills for testable JSONL memory, anti-false-green delivery verification, secret-safe impact scanning, and two-pass SHA-256 rollbacks.",
+      "install_hint": "git clone https://github.com/marcusvinicius-io/SmartBot.git && cd SmartBot && pip install -e . && smartbot install-skills --target all"
+    },
+    {
+      "id": "clipproof",
+      "name": "ClipProof",
+      "job": "Offline Video QA & Mastering",
+      "layer": "guardrails",
+      "author": "Marcus Vinicius",
+      "repo": "marcusvinicius-io/ClipProof",
+      "url": "https://github.com/marcusvinicius-io/ClipProof",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "FFmpeg", "Python 3.9+"],
+      "summary": "Offline video QA gate, dense timestamped contact sheets for multimodal LLMs, black/silence detection, and 2-pass -14 LUFS mastering + 4 Agent Skills.",
+      "install_hint": "git clone https://github.com/marcusvinicius-io/ClipProof.git && cd ClipProof && pip install -e . && clipproof install-skills --target all"
+    },
+    {
+      "id": "ast-grep",
+      "name": "ast-grep",
+      "job": "AST Structural Search & Refactor",
+      "layer": "guardrails",
+      "author": "ast-grep Contributors",
+      "repo": "ast-grep/ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "license": "MIT",
+      "supports": ["Rust CLI", "20+ Languages", "Claude Code", "Codex"],
+      "summary": "Fast Rust CLI for syntax-aware AST code search, linting, and structural rewrites—so agents refactor safely instead of running brittle regex.",
+      "install_hint": "brew install ast-grep (see https://github.com/ast-grep/ast-grep)"
+    },
+    {
+      "id": "repomix",
+      "name": "Repomix",
+      "job": "Codebase Context Packer",
+      "layer": "guardrails",
+      "author": "Kazuki Yamada (yamadashy)",
+      "repo": "yamadashy/repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "license": "MIT",
+      "supports": ["CLI", "MCP", "Token Counting", "Secret Filtering"],
+      "summary": "Packs an entire repository into a clean, AI-friendly single file with exact token counts, gitignore awareness, and built-in secret checks.",
+      "install_hint": "npx repomix (see https://github.com/yamadashy/repomix)"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Official Skills",
+      "job": "Official Skill Reference Pack",
+      "layer": "skills-docs",
+      "author": "Anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0 (see per-skill LICENSE in upstream repo)",
+      "supports": ["Claude Code", "Agent Skills spec"],
+      "summary": "Official public repository of Agent Skills reference implementations and templates maintained by Anthropic.",
+      "install_hint": "See official instructions at https://github.com/anthropics/skills"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "job": "Live Library Docs MCP",
+      "layer": "skills-docs",
+      "author": "Upstash",
+      "repo": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "license": "MIT",
+      "supports": ["Claude Code", "Codex", "Cursor", "MCP"],
+      "summary": "Up-to-date, version-specific library documentation fetched directly into your coding agent via MCP to reduce hallucinated APIs.",
+      "install_hint": "See official MCP setup at https://github.com/upstash/context7"
+    },
+    {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "job": "Browser Automation & Testing MCP",
+      "layer": "skills-docs",
+      "author": "Microsoft",
+      "repo": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "license": "Apache-2.0",
+      "supports": ["Claude Code", "Codex", "Cursor", "MCP"],
+      "summary": "Official Microsoft MCP server giving coding agents fast, deterministic browser control and UI verification via structured accessibility snapshots.",
+      "install_hint": "See official MCP setup at https://github.com/microsoft/playwright-mcp"
+    }
+  ]
+}
