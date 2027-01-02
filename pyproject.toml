@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agentstack-catalog"
-version = "0.2.1"
+version = "0.2.2"
 description = "Curated open-source AI coding agent stack catalog and setup blueprint CLI (workspaces, token savers, verification guardrails, and video QA)."
 readme = "README.md"
 license = { text = "MIT" }
